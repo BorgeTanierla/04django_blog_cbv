@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block content %}
+<main class="grid grid-cols-1 h-screen">
+  <section class="flex flex-col justify-center items-center">
+    <form action="" method="post" class="border border-black space-y-4 p-6 rounded-2xl">
+      <h2 class="mb-4 text-3xl text-center">Create post</h2>
+      {% csrf_token %}
+      {{ form.as_p }}
+      <button type="submit" class="bg-green-500 w-full p-3 rounded-2xl text-2xl text-white font-semibold hover:text-amber-300">Save</button>
+    </form>
+  </section>
+</main>
+{% endblock  %}

@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+
+{% block content %}
+<main class="grid grid-cols-1 h-screen bg-black px-4">
+  <section class="flex flex-col justify-center items-center space-y-6">
+      <h1 class="text-8xl shadow-white font-extrabold font-sans text-cyan-400">Welcome to my blog</h1>
+  <p class="text-4xl font-light font-serif text-white"><a href="{% url 'post_list' %}">Just <span class="font-bold shadow-white hover:text-amber-200">click!</span></<a></p>
+  </section>
+</main>
+  
+{% endblock %}
